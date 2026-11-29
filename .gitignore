@@ -4,5 +4,6 @@ output/
 .env.*
 !.env.example
 node_modules/
+_site/
 *.pdf
 *.command
