@@ -1,0 +1,81 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 260" fill="none">
+  <defs>
+    <linearGradient id="bg" x1="90" y1="0" x2="720" y2="260" gradientUnits="userSpaceOnUse"><stop stop-color="#efeee5"/><stop offset="1" stop-color="#d9dfce"/></linearGradient>
+    <linearGradient id="body" x1="410" y1="112" x2="481" y2="192" gradientUnits="userSpaceOnUse"><stop stop-color="#ed965e"/><stop offset="1" stop-color="#ce532e"/></linearGradient>
+    <linearGradient id="head" x1="402" y1="74" x2="478" y2="130" gradientUnits="userSpaceOnUse"><stop stop-color="#fff9e9"/><stop offset="1" stop-color="#d7dbca"/></linearGradient>
+    <pattern id="dots" width="20" height="20" patternUnits="userSpaceOnUse"><circle cx="1" cy="1" r=".7" fill="#56776a" opacity=".17"/></pattern>
+    <filter id="blur" x="-30%" y="-100%" width="160%" height="300%"><feGaussianBlur stdDeviation="9"/></filter>
+    <filter id="shadow" x="-25%" y="-25%" width="160%" height="170%"><feDropShadow dx="0" dy="5" stdDeviation="4" flood-color="#263e43" flood-opacity=".12"/></filter>
+  </defs>
+  <path fill="url(#bg)" d="M0 0h720v260H0z"/>
+  <path fill="url(#dots)" d="M280 0h440v260H280z"/>
+  <circle cx="517" cy="123" r="107" fill="#f8f5e9" opacity=".44"/>
+  <path d="M309 67h48M333 43v48M645 217h46" stroke="#819987" stroke-opacity=".23"/>
+  <path d="M319 203h12m-6-6v12M667 61h12m-6-6v12" stroke="#b47953" opacity=".5"/>
+  <ellipse cx="516" cy="221" rx="129" ry="20" fill="#36554a" opacity=".15" filter="url(#blur)"/>
+  <g filter="url(#shadow)">
+    <path d="m353 187 147-59 172 72-145 54-174-67Z" fill="#c2cdbc"/>
+    <path d="m353 179 147-59 172 72-145 54-174-67Z" fill="#f0eee1"/>
+    <path d="M353 179v8l174 67v-8l-174-67Z" fill="#b9c6b3"/>
+    <path d="m527 246 145-54v8l-145 54v-8Z" fill="#a8bca9"/>
+    <path d="m385 179 118-47 136 58-113 43-141-54Z" stroke="#ccd5c1"/>
+    <path d="m415 166 140 56m-111-68 141 56m-110-69 139 57m-185 8 115-45m-82 58 115-45" stroke="#d2dac7" stroke-width=".8"/>
+  </g>
+  <!-- Maintenance bench and spare rotor. -->
+  <g>
+    <path d="m545 153 11 4v66l-11-5v-65Zm68-13 9-4v66l-9 4v-66Z" fill="#567b76"/>
+    <path d="m525 136 50-23 65 25-51 25-64-27Z" fill="#72928a"/>
+    <path d="m525 136 64 27v13l-64-27v-13Z" fill="#345f6b"/>
+    <path d="m589 163 51-25v13l-51 25v-13Z" fill="#263e43"/>
+    <path d="m528 137 61 25 48-23" stroke="#a2baaa" stroke-width="2"/>
+    <path d="m582 174 10-4v64l-10 5v-65Z" fill="#345f6b"/>
+    <path d="m549 204 34 14 32-14" stroke="#9aaea0" stroke-width="5"/>
+  </g>
+  <g transform="translate(564 127) rotate(-22)">
+    <ellipse cx="0" cy="0" rx="13" ry="21" fill="#203d43"/>
+    <path d="M0-21h26v42H0" fill="#6c8f89"/>
+    <ellipse cx="26" cy="0" rx="13" ry="21" fill="#345f6b"/>
+    <g stroke="#c1d0bc" stroke-width="2" opacity=".7"><path d="M4-19v38M10-20v40M16-20v40M22-20v40"/></g>
+    <ellipse cx="26" cy="0" rx="8" ry="13" fill="#d8905d"/>
+    <ellipse cx="26" cy="0" rx="3" ry="5" fill="#263e43"/>
+    <path d="M28 0h14" stroke="#b7c6b6" stroke-width="5" stroke-linecap="round"/>
+  </g>
+  <!-- Friendly repair robot, built from the workshop's own shapes. -->
+  <ellipse cx="437" cy="207" rx="47" ry="10" fill="#526e5b" opacity=".14"/>
+  <g>
+    <ellipse cx="405" cy="184" rx="15" ry="21" fill="#233d43"/>
+    <ellipse cx="405" cy="184" rx="9" ry="14" fill="#5d7c75"/>
+    <ellipse cx="405" cy="184" rx="3" ry="5" fill="#c0d0bc"/>
+    <path d="m408 123 29-13 49 18-30 15-48-20Z" fill="#f3b180"/>
+    <path d="m408 123 48 20v53l-48-21v-52Z" fill="url(#body)"/>
+    <path d="m456 143 30-15v52l-30 16v-53Z" fill="#b64d2e"/>
+    <path d="m418 143 27 11v21l-27-12v-20Z" fill="#df794c" stroke="#f4b98a" stroke-width="1"/>
+    <path d="m422 151 18 7m-18-1 18 7m-18-1 10 5" stroke="#a8432b" stroke-width="2" stroke-linecap="round"/>
+    <circle cx="419" cy="137" r="2" fill="#ffe3b9"/><circle cx="446" cy="148" r="2" fill="#ffe3b9"/>
+    <ellipse cx="464" cy="201" rx="15" ry="21" fill="#233d43"/>
+    <ellipse cx="464" cy="201" rx="9" ry="14" fill="#5d7c75"/>
+    <ellipse cx="464" cy="201" rx="3" ry="5" fill="#c0d0bc"/>
+    <path d="m428 111 15-6 14 5-15 8-14-7Z" fill="#9caf9d"/>
+    <path d="m428 111 14 7v11l-14-6v-12Z" fill="#345f6b"/>
+    <path d="m442 118 15-8v11l-15 8v-11Z" fill="#263e43"/>
+    <path d="m402 77 32-15 61 22-34 17-59-24Z" fill="#fff9e9"/>
+    <path d="m402 77 59 24v38l-59-24V77Z" fill="url(#head)"/>
+    <path d="m461 101 34-17v38l-34 17v-38Z" fill="#b4c5b0"/>
+    <path d="m409 89 44 17v22l-44-18V89Z" fill="#263e43"/>
+    <path d="m414 95 7 3v9l-7-3v-9Zm24 10 7 3v9l-7-3v-9Z" fill="#d9e960"/>
+    <path d="m424 111 10 4" stroke="#8eae9b" stroke-width="2" stroke-linecap="round"/>
+    <path d="m470 102 16-8m-16 15 16-8m-16 15 16-8" stroke="#779585" stroke-width="2"/>
+    <path d="M447 66V45" stroke="#54746e" stroke-width="3" stroke-linecap="round"/>
+    <circle cx="447" cy="40" r="6" fill="#dc6037"/><circle cx="445" cy="38" r="2" fill="#fbc294"/>
+  </g>
+  <!-- Articulated arm holding a proper open-ended wrench. -->
+  <path d="m480 145 18-11 13-24" stroke="#345f6b" stroke-width="9" stroke-linecap="round" stroke-linejoin="round"/>
+  <circle cx="498" cy="134" r="6" fill="#93ada0"/><circle cx="498" cy="134" r="2.5" fill="#263e43"/>
+  <path d="m510 114 12-27" stroke="#9aafa1" stroke-width="8" stroke-linecap="round"/>
+  <path d="M519 90c-8-3-10-11-6-18l3 11 9 3 7-6-2-11c8 6 10 16 4 22-4 5-10 4-15-1Z" fill="#b8c9b6" stroke="#77958b" stroke-width="1"/>
+  <path d="m400 140-13 12 6 18" stroke="#345f6b" stroke-width="8" stroke-linecap="round"/>
+  <circle cx="387" cy="152" r="5" fill="#93ada0"/>
+  <path d="m390 169 6 2" stroke="#c0cebb" stroke-width="8" stroke-linecap="round"/>
+  <path d="m613 88 10 4 7-5" stroke="#8eae9b" stroke-width="2" stroke-linecap="round" opacity=".8"/>
+  <circle cx="619" cy="87" r="17" stroke="#8eae9b" stroke-opacity=".35"/>
+</svg>
